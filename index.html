@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InternalX</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+
+  <meta name="theme-color" content="#2563eb" />
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>InternalX</h1>
+    <p class="subtitle">Internal Marks Calculator</p>
+
+    <div class="tabs">
+      <button onclick="showTheory()">Theory</button>
+      <button onclick="showLab()">Lab + Theory</button>
+    </div>
+
+    <!-- THEORY SECTION -->
+    <div id="theorySection">
+
+      <h2>Pure Theory Subject</h2>
+
+      <input type="number" id="t1" placeholder="Test 1 Marks" />
+      <input type="number" id="t2" placeholder="Test 2 Marks" />
+      <input type="number" id="t3" placeholder="Test 3 Marks" />
+
+      <input type="number" id="assignment" placeholder="Assignment Marks (Out of 5)" />
+
+      <input type="number" id="attendance" placeholder="Attendance Marks (Out of 5)" />
+
+      <button class="calculate" onclick="calculateTheory()">
+        Calculate Theory Internal
+      </button>
+
+      <div id="theoryResult" class="result"></div>
+
+    </div>
+
+    <!-- LAB SECTION -->
+    <div id="labSection" style="display:none;">
+
+      <h2>Lab + Theory Subject</h2>
+
+      <input type="number" id="lt1" placeholder="Test 1 Marks" />
+      <input type="number" id="lt2" placeholder="Test 2 Marks" />
+      <input type="number" id="lt3" placeholder="Test 3 Marks" />
+
+      <input type="number" id="labInternal" placeholder="Lab Internal (Out of 20)" />
+
+      <input type="number" id="labAssignment" placeholder="Assignment Marks (Out of 5)" />
+
+      <input type="number" id="labAttendance" placeholder="Attendance Marks (Out of 5)" />
+
+      <button class="calculate" onclick="calculateLab()">
+        Calculate Lab Internal
+      </button>
+
+      <div id="labResult" class="result"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
